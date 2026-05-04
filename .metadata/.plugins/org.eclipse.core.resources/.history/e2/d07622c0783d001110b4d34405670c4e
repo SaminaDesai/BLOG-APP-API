@@ -1,0 +1,5 @@
+package com.samina.blog.entities;
+
+public class User {
+
+}

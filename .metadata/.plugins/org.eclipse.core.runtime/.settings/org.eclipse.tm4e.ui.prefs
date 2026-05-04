@@ -1,0 +1,7 @@
+eclipse.preferences.version=1
+org.eclipse.tm4e.ui.taskTags=[{"priority"\:"NORMAL","tag"\:"TODO","type"\:"TASK"},{"priority"\:"HIGH","tag"\:"FIXME","type"\:"TASK"},{"priority"\:"NORMAL","tag"\:"HACK","type"\:"TASK"},{"severity"\:"INFO","tag"\:"ATTN","type"\:"PROBLEM"},{"severity"\:"INFO","tag"\:"NOTE","type"\:"PROBLEM"},{"priority"\:"NORMAL","tag"\:"XXX","type"\:"TASK"},{"priority"\:"HIGH","tag"\:"BUG","type"\:"TASK"},{"priority"\:"NORMAL","tag"\:"OPTIMIZE","type"\:"TASK"}]
+org.eclipse.tm4e.ui.text.templates.custom=<?xml version\="1.0" encoding\="UTF-8" standalone\="no"?><templates/>
+org.eclipse.tm4e.ui.themeAssociations=[]
+org.eclipse.tm4e.ui.themes=[]
+org.eclipse.tm4e.ui.themes.defaultLightTheme=org.eclipse.tm4e.ui.themes.EclipseLight
+org.eclipse.tm4e.ui.tmScopeHoverEnabled=false

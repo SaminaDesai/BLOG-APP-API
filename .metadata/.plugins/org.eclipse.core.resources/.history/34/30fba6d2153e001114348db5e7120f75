@@ -1,0 +1,5 @@
+package com.samina.blog.exceptions;
+
+public class ResourceNotFoundException {
+
+}

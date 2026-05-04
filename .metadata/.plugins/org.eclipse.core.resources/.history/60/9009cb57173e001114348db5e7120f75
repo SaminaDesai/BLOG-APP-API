@@ -1,0 +1,5 @@
+package com.samina.blog.controllers;
+
+public class UserController {
+
+}

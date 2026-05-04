@@ -1,0 +1,5 @@
+package com.samina.blog.repositories;
+
+public class UserRepo {
+
+}
