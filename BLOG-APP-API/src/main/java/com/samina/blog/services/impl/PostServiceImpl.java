@@ -142,7 +142,7 @@ public class PostServiceImpl implements PostService {
         response.setPageSize(pagePost.getSize());
         response.setTotalElements(pagePost.getTotalElements());
         response.setTotalPages(pagePost.getTotalPages());
-        response.setLastPage(pagePost.isLast());
+//        response.setLastPage(pagePost.isLast());
 
         return response;
     }

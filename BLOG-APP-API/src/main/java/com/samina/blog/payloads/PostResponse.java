@@ -16,7 +16,7 @@ public class PostResponse
     private int pageSize;
     private long totalElements;
     private int totalPages;
-    private boolean lastPage;
+//    private boolean lastPage;
 
 }
 
